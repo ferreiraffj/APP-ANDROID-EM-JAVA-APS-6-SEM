@@ -1,0 +1,6 @@
+<resources xmlns:tools="http://schemas.android.com/tools">
+    <!-- Base application theme. -->
+    <style name="Base.Theme.PIVC_BIOMETRIC_APP" parent="Theme.Material3.Light.NoActionBar"/>
+
+    <style name="Theme.PIVC_BIOMETRIC_APP" parent="Base.Theme.PIVC_BIOMETRIC_APP" />
+</resources>
